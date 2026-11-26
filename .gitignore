@@ -31,3 +31,10 @@ Desktop.ini
 
 # Source videos for README GIFs (kept locally only)
 PortfolioUE5/Content/videoShowcase/
+
+# Third-party Fab assets (Fab Standard License, not redistributable)
+PortfolioUE5/Content/FC_BirchTreeSample/
+PortfolioUE5/Content/GV_FreeShrubsPack/
+PortfolioUE5/Content/MSPresets/
+PortfolioUE5/Content/Terrain/Environment/Fab/
+DCC/Fab/

@@ -1,0 +1,8 @@
+final_hwrt             meadow    frame   9.67 rt  10.37 vis  4.77 gpu   8.96 shadow  0.82 naniteVB  1.76 dc  1080
+final_hwrt             path      frame   8.47 rt  10.32 vis  4.68 gpu   9.00 shadow  0.82 naniteVB  1.79 dc  1007
+final_hwrt             overview  frame   9.87 rt  11.02 vis  5.02 gpu   9.74 shadow  1.20 naniteVB  2.30 dc   739
+final_hwrt             sun       frame   9.04 rt   9.92 vis  3.79 gpu   8.68 shadow  0.80 naniteVB  1.36 dc  1047
+final_swrt             meadow    frame   8.33 rt   9.25 vis  4.31 gpu   8.11 shadow  0.76 naniteVB  1.57 dc  1091
+final_swrt             path      frame   8.33 rt   8.81 vis  4.40 gpu   8.22 shadow  0.86 naniteVB  1.71 dc   987
+final_swrt             overview  frame   8.33 rt   9.71 vis  4.66 gpu   8.78 shadow  1.29 naniteVB  2.21 dc   730
+final_swrt             sun       frame   8.33 rt   8.67 vis  4.10 gpu   7.93 shadow  0.82 naniteVB  1.43 dc  1047
