@@ -4,6 +4,8 @@
 
 Карта: `PortfolioUE5/Content/Terrain/Maps/Terrain.umap`
 
+![Прогулка по поляне](Images/terrain_stand.gif)
+
 ![Поляна](Images/terrain_glade.jpg)
 
 ## Ландшафт и мастер-материалы
