@@ -176,6 +176,12 @@ Telegram [@mapiAP](https://t.me/mapiAP)
 
 Сцена: `PortfolioUE5/Content/Terrain/Maps/Terrain.umap`
 
+### RailwayGlade: железная дорога на лесной поляне
+
+Рельсы, шпалы и линия столбов с проводами строятся по редактируемым сплайнам. На карте можно пройти от начала прямого участка до левого поворота, скрытого за лесным подъёмом. Для полного вида растительности нужны те же наборы Fab, что и для Terrain. Текстура шпал: [Rough Wood от Poly Haven (CC0)](https://polyhaven.com/a/rough_wood).
+
+Сцена: `PortfolioUE5/Content/Infrastructure/RailwayGlade.umap`
+
 ## Level Design
 
 ### LD_Warehouse: уровень и инструменты для левел-дизайнеров
