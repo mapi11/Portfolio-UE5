@@ -37,5 +37,12 @@ PortfolioUE5/Content/FC_BirchTreeSample/
 PortfolioUE5/Content/GV_FreeShrubsPack/
 PortfolioUE5/Content/MSPresets/
 PortfolioUE5/Content/Terrain/Environment/Fab/
-PortfolioUE5/Content/Infrastructure/Local/
+PortfolioUE5/Content/Infrastructure/Local/*
+# CC BY pole pack and the RailwayGlade editor tool
+!PortfolioUE5/Content/Infrastructure/Local/PoleVariants/
+!PortfolioUE5/Content/Infrastructure/Local/Editor/
+PortfolioUE5/Content/Infrastructure/Local/Editor/*
+!PortfolioUE5/Content/Infrastructure/Local/Editor/railway_live.py
+!PortfolioUE5/Content/Infrastructure/Local/Editor/foliage_source_public.json
+PortfolioUE5/Content/Python/__pycache__/
 DCC/Fab/

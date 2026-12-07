@@ -180,6 +180,8 @@ Telegram [@mapiAP](https://t.me/mapiAP)
 
 Рельсы, шпалы и линия столбов с проводами строятся по редактируемым сплайнам. На карте можно пройти от начала прямого участка до левого поворота, скрытого за лесным подъёмом. Для полного вида растительности нужны те же наборы Fab, что и для Terrain. Текстура шпал: [Rough Wood от Poly Haven (CC0)](https://polyhaven.com/a/rough_wood).
 
+Модели столбов — [Wood Utility Poles](https://www.fab.com/listings/f9234209-1878-478e-928e-56e043b341d0), автор Eleanie. Модели и текстуры импортированы в Unreal Engine и используют настроенные в проекте материалы. Они распространяются на условиях [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). В `BP_UtilityLine` для `Pole Mesh 01–03` подходят `SM_WoodPole_01–03` из `Infrastructure/Local/PoleVariants`.
+
 Сцена: `PortfolioUE5/Content/Infrastructure/RailwayGlade.umap`
 
 ## Level Design
